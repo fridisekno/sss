@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #CD5D5D;
+}
+.main{
+    width: 1440px;
+    border: 2px solid blue;
+   
+
+}
+.CONTAINER{
+    margin: 0 auto;
+    padding: 0 166px;
+}
+.h1{
+    text-align: center;
+    font-size: 64px;
+    font-weight: 400;
+    color: white;
+  
+}
+.span{
+    color: yellow;
+    font-weight: 700;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar li{
+    font-size: 15px;
+    font-weight: normal;
+
+}
+#logo{
+    font-size: 40px;
+    font-weight: 400;
+}
+.kartocki{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.card{
+    width: 300px;
+    height: 300px;
+    background-color: black;
+}
+.card h4{
+    font-size: 24px;
+    font-weight: 700;
+    margin: 18px o;
+}
+.card p{
+    font-size: 13px;
+    font-weight: 400;
+    padding: 0 24px;
+}
